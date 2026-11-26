@@ -90,8 +90,8 @@ Nothing to install. Put this in the agent's instructions file (`CLAUDE.md`,
 
 | Server | What it detects | Conforms to |
 | --- | --- | --- |
-| [CPersona](https://github.com/Cloto-dev/CPersona) 2.5.10 and later | storage integrity of an agent's memory store | v1 (v1.1 in progress) |
-| CScheduler (the pilot; not publicly distributed) | drift in a plan graph of scopes, goals and tasks | v1 (v1.1 in progress) |
+| [CPersona](https://github.com/Cloto-dev/CPersona) 2.5.10 and later | storage integrity of an agent's memory store | v1.1 from 2.6.1 (v1 from 2.5.10 to 2.6.0) |
+| CScheduler (the pilot; not publicly distributed) | drift in a plan graph of scopes, goals and tasks | v1.1 |
 
 Both are Python servers by the same maintainer. A third implementation, in
 another language or by another team, is the evidence this standard most needs:
